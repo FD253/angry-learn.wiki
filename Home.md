@@ -3,6 +3,7 @@
 ## Práctica
 
 @FD253: Ejercicios de lectura (Tetris, Karaoke)
+
 @ganiserb: Ejercicios de coordinación: Seguir trazos + Ritmo
 
 ## Pendientes
