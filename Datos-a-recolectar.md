@@ -23,6 +23,7 @@ Es decir que cuando la app se comunica con el backend para pasarle los datos, y 
 ##Karaoke
 - Si es correcto o incorrecto (el item, ver si se especifica más, por ejemplo apenas mal, mal,  muy mal, etc)
 - Tipo de letra elegida
+- Tiempo transcurrido entre comenzar y correcto/incorrecto
 
 ##Trazos
 - Nivel jugado
