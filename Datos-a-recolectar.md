@@ -16,6 +16,11 @@ Es decir que cuando la app se comunica con el backend para pasarle los datos, y 
 
 ##Ritmo
 - Al empezar a jugar un nivel
--  ~~Qué nivel empezó a jugar~~
--  En qué momento jugó
--  Qué puntuación obtuvo
+- ~~Qué nivel empezó a jugar~~
+- En qué momento jugó
+- Qué puntuación obtuvo
+
+##Karaoke
+- Si es correcto o incorrecto (el item, ver si se especifica más, por ejemplo apenas mal, mal,  muy mal, etc)
+- Tipo de letra elegida
+- 
